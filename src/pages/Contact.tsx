@@ -1,12 +1,38 @@
 import { useState } from "react";
+import emailjs from "@emailjs/browser";
+
+const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
 export default function Contact() {
   const [form, setForm] = useState({ firstName: "", lastName: "", company: "", email: "", phone: "", country: "", message: "" });
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
-  const handle = (e: React.FormEvent) => {
+  const handle = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setStatus("sending");
+
+    try {
+      await emailjs.send(
+        SERVICE_ID,
+        TEMPLATE_ID,
+        {
+          first_name: form.firstName,
+          last_name: form.lastName,
+          company: form.company,
+          email: form.email,
+          phone: form.phone,
+          country: form.country,
+          message: form.message,
+        },
+        { publicKey: PUBLIC_KEY }
+      );
+      setStatus("sent");
+    } catch (err) {
+      console.error("EmailJS send failed:", err);
+      setStatus("error");
+    }
   };
 
   return (
@@ -31,7 +57,7 @@ export default function Contact() {
               <div className="space-y-6">
                 {[
                   { label: "Address", value: "Accra, Ghana\nWest Africa", icon: "📍" },
-                  { label: "Email", value: "info@afrishea.com", icon: "✉️" },
+                  { label: "Email", value: "info@siriusnaturals.com", icon: "✉️" },
                   { label: "Phone", value: "+233 000 000 000", icon: "📞" },
                   { label: "Business Hours", value: "Monday – Friday\n08:00 – 17:00 GMT", icon: "🕐" },
                 ].map(item => (
@@ -60,7 +86,7 @@ export default function Contact() {
 
             {/* Form */}
             <div className="lg:col-span-2">
-              {submitted ? (
+              {status === "sent" ? (
                 <div className="bg-[#2C4A3E] p-12 text-center">
                   <div className="text-4xl mb-5">✓</div>
                   <h3 className="font-serif text-2xl text-white mb-3">Thank you. Your message has been received.</h3>
@@ -102,11 +128,18 @@ export default function Contact() {
                     />
                   </div>
 
+                  {status === "error" && (
+                    <p className="text-[13px] text-red-700 bg-red-50 border border-red-200 px-4 py-3">
+                      Something went wrong sending your message. Please try again, or email us directly at info@siriusnaturals.com.
+                    </p>
+                  )}
+
                   <button
                     type="submit"
-                    className="bg-[#2C4A3E] text-white px-8 py-4 text-[14px] font-medium hover:bg-[#1f3529] transition-colors w-full md:w-auto"
+                    disabled={status === "sending"}
+                    className="bg-[#2C4A3E] text-white px-8 py-4 text-[14px] font-medium hover:bg-[#1f3529] transition-colors w-full md:w-auto disabled:opacity-60 disabled:cursor-not-allowed"
                   >
-                    Send Message
+                    {status === "sending" ? "Sending..." : "Send Message"}
                   </button>
                 </form>
               )}
