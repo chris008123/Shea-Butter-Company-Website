@@ -58,7 +58,8 @@ export default function Contact() {
                 {[
                   { label: "Address", value: "Accra, Ghana\nWest Africa", icon: "📍" },
                   { label: "Email", value: "info@siriusnaturals.com", icon: "✉️" },
-                  { label: "Phone", value: "+233 000 000 000", icon: "📞" },
+                  { label: "Phone", value: "+233 54 108 7863", icon: "📞" },
+                  { label: "Phone", value: "+1 332-250-7718", icon: "📞" },
                   { label: "Business Hours", value: "Monday – Friday\n08:00 – 17:00 GMT", icon: "🕐" },
                 ].map(item => (
                   <div key={item.label} className="flex gap-4">
