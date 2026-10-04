@@ -77,13 +77,16 @@ export default function Footer() {
             <ul className="space-y-3 text-[13px] text-[#9B9180]">
               <li className="leading-relaxed">Accra, Ghana<br />West Africa</li>
               <li>
-                <a href="mailto:info@afrishea.com" className="hover:text-[#EDE4D3] transition-colors">
-                  info@sirius.com
+                <a href="mailto:info@siriusnaturals.com" className="hover:text-[#EDE4D3] transition-colors">
+                  info@siriusnaturals.com
                 </a>
               </li>
               <li>
                 <a href="tel:+233541087863" className="hover:text-[#EDE4D3] transition-colors">
                   +233 54 108 7863
+                </a>
+                <a href="tel:+233541087863" className="hover:text-[#EDE4D3] transition-colors">
+                  +1 332-250-7718
                 </a>
               </li>
             </ul>
