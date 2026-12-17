@@ -15,7 +15,7 @@ export default function Sustainability() {
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">Sustainability</span>
           </div>
           <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight mb-6">
-            Sourcing that creates value beyond the product.
+            Shea sourcing that creates value beyond the product.
           </h1>
           <p className="text-[16px] text-white/70 max-w-lg leading-relaxed">
             Our commitment to responsible sourcing extends beyond quality control. It shapes how we work with communities, how we think about the environment, and how we build long-term supply chains.

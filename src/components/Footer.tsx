@@ -87,7 +87,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:+233541087863" className="hover:text-[#EDE4D3] transition-colors">
+                <a href="tel:+13322507718" className="hover:text-[#EDE4D3] transition-colors">
                   +1 332-250-7718
                 </a>
               </li>
@@ -97,7 +97,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[12px] text-[#5A5348]">
+          <p className="text-[12px] text-[#5A5348]" suppressHydrationWarning>
             © {year} Sirius Shea Butter Ltd. All rights reserved.
           </p>
           <div className="flex items-center gap-6">

@@ -8,7 +8,7 @@ export default function SheaButter() {
     { k: "Colour", v: "Ivory / Cream / Yellow" },
     { k: "Organic", v: "Organic & Conventional" },
     { k: "Min. Order", v: "1.2 MT (subject to confirmation)" },
-    { k: "Packaging", v: "30 kg export cartons" },
+    { k: "Packaging", v: "30 kg cartons" },
     { k: "Shelf Life", v: "24 months (typical)" },
     { k: "Storage", v: "Cool, dry conditions" },
     { k: "Shipping", v: "Sea freight / Air freight" },
@@ -77,7 +77,7 @@ export default function SheaButter() {
                 <h2 className="font-serif text-2xl text-[#1A1A18] mb-5">Packaging</h2>
                 <div className="border border-[#D6CABB] p-6">
                   <p className="text-[14px] text-[#6B6356] leading-relaxed">
-                    Standard packaging is 30 kg export cartons, prepared for international freight. Packaging specifications may vary according to buyer requirements — please discuss your specific needs with our team.
+                    Standard packaging is 30 kg cartons, prepared for international freight. Packaging specifications may vary according to buyer requirements — please discuss your specific needs with our team.
                   </p>
                 </div>
               </div>
@@ -86,7 +86,7 @@ export default function SheaButter() {
                 <h2 className="font-serif text-2xl text-[#1A1A18] mb-5">Documentation</h2>
                 <p className="text-[14px] text-[#6B6356] leading-relaxed mb-4">Documentation available upon request may include:</p>
                 <ul className="space-y-2">
-                  {["Certificate of Analysis", "Organic certification (where applicable)", "Product specification sheet", "Origin documentation", "Export documentation", "Additional buyer-required documentation"].map(doc => (
+                  {["Certificate of Analysis", "Organic certification (where applicable)", "Product specification sheet", "Origin documentation", "Shipping documentation", "Additional buyer-required documentation"].map(doc => (
                     <li key={doc} className="flex items-center gap-3 text-[14px] text-[#4A4540]">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#B8860B] flex-shrink-0" />
                       {doc}

@@ -18,7 +18,7 @@ export default function About() {
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">About Us</span>
           </div>
           <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight">
-            Rooted in Ghana. Connected to the world.
+            A Ghanaian shea supplier, connected to the world.
           </h1>
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function About() {
               </div>
               <h2 className="font-serif text-4xl text-[#1A1A18] mb-6">Connecting Ghana's shea wealth to the world.</h2>
               <p className="text-[15px] text-[#6B6356] leading-relaxed mb-5">
-                Afri Shea operates within the West African shea value chain, sourcing raw shea nuts and producing unrefined shea butter from Ghana's northern shea-producing regions. We work with communities at the heart of production and supply international buyers with reliable, traceable product.
+                Sirius Shea Butter operates within the West African shea value chain, sourcing raw shea nuts and producing unrefined shea butter from Ghana's northern shea-producing regions. We work with communities at the heart of production and supply international buyers with reliable, traceable product.
               </p>
               <p className="text-[15px] text-[#6B6356] leading-relaxed mb-5">
                 Ghana is one of West Africa's primary shea-producing nations. The shea parklands of the north have supported livelihoods — particularly for women — for generations. Our role is to connect that wealth responsibly with international demand.
@@ -96,7 +96,7 @@ export default function About() {
             {[
               { name: "Team Member Name", role: "Business Development", bio: "This role focuses on building relationships with international buyers and facilitating new market opportunities for the company." },
               { name: "Team Member Name", role: "Operations & Sourcing", bio: "Responsible for coordinating sourcing activities, quality oversight and logistics across the supply chain." },
-              { name: "Team Member Name", role: "Finance & Administration", bio: "Manages financial operations, documentation and administrative functions for export compliance." },
+              { name: "Team Member Name", role: "Finance & Administration", bio: "Manages financial operations, documentation and administrative functions for sales compliance." },
             ].map((member, i) => (
               <div key={i} className="border border-[#D6CABB] p-7">
                 <div className="w-full h-52 bg-[#EDE4D3] mb-5 flex items-center justify-center">
@@ -118,7 +118,7 @@ export default function About() {
       <section className="py-20 bg-[#2C4A3E]">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="font-serif text-3xl text-white mb-4">Ready to discuss a supply arrangement?</h2>
-          <p className="text-[15px] text-white/60 mb-8">Contact our team to learn more about our products, sourcing and export capabilities.</p>
+          <p className="text-[15px] text-white/60 mb-8">Contact our team to learn more about our products, sourcing and sales.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/request-a-quote" className="bg-[#B8860B] text-white px-7 py-3.5 text-[14px] font-medium hover:bg-[#9A7209] transition-colors">Request a Quote</Link>
             <Link to="/contact" className="border border-white/30 text-white px-7 py-3.5 text-[14px] font-medium hover:bg-white/10 transition-colors">Contact Us</Link>

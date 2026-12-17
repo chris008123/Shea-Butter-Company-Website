@@ -43,7 +43,7 @@ export default function Contact() {
             <span className="w-8 h-px bg-[#B8860B]" />
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">Contact</span>
           </div>
-          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-xl leading-tight">Let's talk about your requirements.</h1>
+          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-xl leading-tight">Let's talk about your shea requirements.</h1>
           <p className="text-[16px] text-white/60 max-w-lg mt-5">Tell us what you need, where you are located, and the quantity you are looking for. Our team will get back to you.</p>
         </div>
       </section>

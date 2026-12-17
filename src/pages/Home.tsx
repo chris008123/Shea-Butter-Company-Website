@@ -14,6 +14,7 @@ import {
   Plane,
   FileText,
 } from "lucide-react";
+import { articles } from "../data/articles";
 
 function useScrollReveal() {
   const ref = useRef<HTMLDivElement>(null);
@@ -51,7 +52,7 @@ const supplyChainSteps = [
   { icon: Cog, label: "Processing", desc: "Careful extraction" },
   { icon: Package2, label: "Shea Butter", desc: "Unrefined output" },
   { icon: FlaskConical, label: "Quality Control", desc: "Standards assurance" },
-  { icon: PackageCheck, label: "Packaging", desc: "Export-ready format" },
+  { icon: PackageCheck, label: "Packaging", desc: "Ready for delivery" },
   { icon: Warehouse, label: "Warehousing", desc: "Secure storage" },
   { icon: Ship, label: "Logistics", desc: "International freight" },
   { icon: Globe2, label: "Destination", desc: "Global buyers" },
@@ -71,7 +72,7 @@ const whyChooseUs = [
   { title: "Reliable Supply", desc: "Built around dependable sourcing networks and bulk procurement capacity to serve industrial buyers." },
   { title: "Traceability", desc: "Visibility across the supply chain from community collection through to international shipment." },
   { title: "Quality Focus", desc: "Careful handling, processing and quality control throughout each stage of production." },
-  { title: "Export Capability", desc: "Prepared to serve international customers across key global markets with appropriate documentation." },
+  { title: "International Sales", desc: "Prepared to serve international customers across key global markets with appropriate documentation." },
   { title: "Responsible Sourcing", desc: "Supporting communities and protecting the shea ecosystem through ethical procurement practices." },
 ];
 
@@ -79,7 +80,7 @@ const logistics = [
   { title: "Sea Freight", desc: "Large-volume shipments via ocean freight from Ghanaian ports.", icon: Ship },
   { title: "Air Freight", desc: "Urgent or smaller shipments where air freight is appropriate.", icon: Plane },
   { title: "FCL", desc: "Full container loads for large international buyers.", icon: Package2 },
-  { title: "Documentation", desc: "Export documentation, certificates and shipping support.", icon: FileText },
+  { title: "Documentation", desc: "Shipping documentation, certificates and shipping support.", icon: FileText },
 ];
 
 export default function Home() {
@@ -115,8 +116,8 @@ export default function Home() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-[#B8860B] font-medium">Ghana · West Africa</span>
             </div>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-white leading-[1.1] mb-5 sm:mb-6">
-              Premium Shea<br />
-              <em className="not-italic text-[#D4A843]">from West Africa,</em><br />
+              Bulk Shea Butter<br />
+              <em className="not-italic text-[#D4A843]">from Ghana,</em><br />
               Sourced with Purpose.
             </h1>
             <p className="text-[15px] sm:text-[16px] text-white/80 leading-relaxed mb-8 sm:mb-10 max-w-lg">
@@ -140,7 +141,7 @@ export default function Home() {
 
             {/* Trust indicators */}
             <div className="flex flex-wrap gap-2.5 sm:gap-4 mt-8 sm:mt-12">
-              {["Bulk Supply", "Organic Options", "International Export", "Traceable Sourcing"].map((tag) => (
+              {["Bulk Supply", "Organic Options", "International Sales", "Traceable Sourcing"].map((tag) => (
                 <span key={tag} className="text-[10px] sm:text-[11px] text-white/60 border border-white/20 px-2.5 sm:px-3 py-1 sm:py-1.5 uppercase tracking-wider">
                   {tag}
                 </span>
@@ -163,7 +164,7 @@ export default function Home() {
             {[
               { label: "Quality Assured", sub: "Certifications available on request" },
               { label: "Traceable Supply", sub: "From parkland to destination" },
-              { label: "Export Ready", sub: "International documentation" },
+              { label: "Ready to Ship", sub: "International documentation" },
               { label: "Responsible Sourcing", sub: "Ethical & sustainable" },
             ].map((item) => (
               <div key={item.label} className="px-2 sm:px-4">
@@ -299,7 +300,7 @@ export default function Home() {
                     High-quality raw shea nuts sourced from Ghana's shea-producing communities. Suitable for shea butter production, commodity trading, and industrial processing.
                   </p>
                   <div className="flex flex-wrap gap-2 mb-6">
-                    {["Processing", "Trading", "Industrial", "Export"].map((tag) => (
+                    {["Processing", "Trading", "Industrial", "Wholesale"].map((tag) => (
                       <span key={tag} className="text-[11px] bg-[#F4EFE6] text-[#6B6356] px-2.5 py-1 uppercase tracking-wide">
                         {tag}
                       </span>
@@ -477,7 +478,7 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-3 sm:gap-4">
                 {[
                   { metric: "1.2 MT", label: "Minimum Order", note: "Subject to confirmation" },
-                  { metric: "30 kg", label: "Standard Carton", note: "Export packaging" },
+                  { metric: "30 kg", label: "Standard Carton", note: "Standard packaging" },
                   { metric: "Sea & Air", label: "Shipping", note: "International freight" },
                   { metric: "Global", label: "Markets Served", note: "Key international regions" },
                 ].map((item) => (
@@ -609,13 +610,9 @@ export default function Home() {
           </RevealSection>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { title: "Understanding Ghana's Shea Value Chain", cat: "Supply Chain", date: "August 2026", img: "photo-1665904285523-47c0a6fdfc0e", excerpt: "An overview of how shea moves from Ghana's parklands to international markets." },
-              { title: "The Role of Women in West Africa's Shea Industry", cat: "Community", date: "July 2026", img: "photo-1650812317207-ea1d1bb24594", excerpt: "Women are the backbone of shea collection and processing across West Africa." },
-              { title: "Why Shea Parklands Matter for Sustainable Supply", cat: "Sustainability", date: "June 2026", img: "photo-1611418612389-3e442c6c8a26", excerpt: "Protecting shea tree landscapes is essential for long-term commodity viability." },
-            ].map((article, i) => (
-              <RevealSection key={article.title} delay={i * 80}>
-                <Link to="/insights" className="group block">
+            {articles.slice(0, 3).map((article, i) => (
+              <RevealSection key={article.slug} delay={i * 80}>
+                <Link to={`/insights/${article.slug}`} className="group block">
                   <div className="overflow-hidden mb-4 sm:mb-5 h-44 sm:h-52 bg-[#EDE4D3]">
                     <img
                       src={`https://images.unsplash.com/${article.img}?w=600&h=400&fit=crop&auto=format`}

@@ -12,7 +12,7 @@ export default function WhatWeDo() {
             <span className="w-8 h-px bg-[#B8860B]" />
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">What We Do</span>
           </div>
-          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight">Connecting Ghana's shea to the world.</h1>
+          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight">Sourcing, processing and selling Ghana's shea.</h1>
         </div>
       </section>
 
@@ -24,9 +24,9 @@ export default function WhatWeDo() {
                 <span className="w-8 h-px bg-[#B8860B]" />
                 <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">Our Business</span>
               </div>
-              <h2 className="font-serif text-4xl text-[#1A1A18] mb-6">We source, process and export Ghana's finest shea.</h2>
+              <h2 className="font-serif text-4xl text-[#1A1A18] mb-6">We source, process and sell Ghana's finest shea.</h2>
               <p className="text-[15px] text-[#6B6356] leading-relaxed mb-5">
-                Our core business is the sourcing, processing and international export of unrefined shea butter and raw shea nuts from Ghana's northern shea-producing regions. We operate within the full shea value chain, from community collection through quality control and international logistics.
+                Our core business is the sourcing, processing and selling of unrefined shea butter and raw shea nuts from Ghana's northern shea-producing regions. We operate within the full shea value chain, from community collection through quality control and international logistics.
               </p>
               <p className="text-[15px] text-[#6B6356] leading-relaxed">
                 We serve international buyers who need a reliable, quality-conscious West African supplier — cosmetics manufacturers, ingredient distributors, commodity traders and food processors.
@@ -37,8 +37,8 @@ export default function WhatWeDo() {
                 { step: "01", title: "Sourcing", desc: "We work with shea-producing communities in northern Ghana to source raw shea nuts through ethical, responsible procurement." },
                 { step: "02", title: "Processing", desc: "Shea nuts are processed into unrefined shea butter using methods that preserve natural properties and meet quality standards." },
                 { step: "03", title: "Quality Control", desc: "Product is assessed at multiple stages to meet the standards required by international industrial buyers." },
-                { step: "04", title: "Packaging", desc: "Export-ready packaging in 30 kg cartons, prepared for international freight requirements." },
-                { step: "05", title: "International Export", desc: "Shipments to international buyers via sea freight and air, with documentation support and logistics coordination." },
+                { step: "04", title: "Packaging", desc: "Standard packaging in 30 kg cartons, prepared for international freight requirements." },
+                { step: "05", title: "International Sales", desc: "Shipments to international buyers via sea freight and air, with documentation support and logistics coordination." },
               ].map(item => (
                 <div key={item.step} className="flex gap-6 p-5 border border-[#D6CABB] hover:border-[#2C4A3E] transition-colors">
                   <div className="font-serif text-2xl text-[#B8860B] flex-shrink-0">{item.step}</div>
@@ -70,7 +70,7 @@ export default function WhatWeDo() {
       <section className="py-16 bg-[#F4EFE6]">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="font-serif text-3xl text-[#1A1A18] mb-4">Ready to discuss your requirements?</h2>
-          <p className="text-[15px] text-[#6B6356] mb-8">Our team is available to discuss product enquiries, export logistics and supply arrangements.</p>
+          <p className="text-[15px] text-[#6B6356] mb-8">Our team is available to discuss product enquiries, delivery logistics and supply arrangements.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/request-a-quote" className="bg-[#2C4A3E] text-white px-7 py-3.5 text-[14px] font-medium hover:bg-[#1f3529] transition-colors">Request a Quote</Link>
             <Link to="/contact" className="border border-[#D6CABB] text-[#1A1A18] px-7 py-3.5 text-[14px] font-medium hover:border-[#2C4A3E] transition-colors">Contact Us</Link>

@@ -8,7 +8,7 @@ export default function SheaNuts() {
     { k: "Grade", v: "A / Commodity" },
     { k: "Supply", v: "Bulk" },
     { k: "Min. Order", v: "Subject to confirmation" },
-    { k: "Export", v: "International" },
+    { k: "Sales", v: "International" },
     { k: "Moisture", v: "Per buyer specification" },
     { k: "Storage", v: "Dry, ventilated conditions" },
     { k: "Shipping", v: "Sea freight" },
@@ -56,7 +56,7 @@ export default function SheaNuts() {
               <div>
                 <h2 className="font-serif text-2xl text-[#1A1A18] mb-5">Typical Uses</h2>
                 <div className="grid grid-cols-2 gap-3">
-                  {["Shea butter production", "Industrial processing", "Commodity trading", "Ingredient manufacture", "Bulk export", "Research & development"].map(app => (
+                  {["Shea butter production", "Industrial processing", "Commodity trading", "Ingredient manufacture", "Bulk sales", "Research & development"].map(app => (
                     <div key={app} className="bg-[#F4EFE6] px-4 py-3 text-[13px] text-[#4A4540]">{app}</div>
                   ))}
                 </div>

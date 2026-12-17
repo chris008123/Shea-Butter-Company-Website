@@ -1,14 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-
-const articles = [
-  { slug: "ghana-shea-value-chain", title: "Understanding Ghana's Shea Value Chain", cat: "Supply Chain", date: "August 2026", img: "photo-1665904285523-47c0a6fdfc0e", excerpt: "A comprehensive overview of how shea moves from Ghana's parklands to international markets, and the key actors involved at each stage.", readTime: "7 min read" },
-  { slug: "women-shea-west-africa", title: "The Role of Women in West Africa's Shea Industry", cat: "Community", date: "July 2026", img: "photo-1650812317207-ea1d1bb24594", excerpt: "Women are the backbone of shea collection and processing across West Africa. This piece explores their contribution and why it matters for buyers.", readTime: "5 min read" },
-  { slug: "shea-parklands-matter", title: "Why Shea Parklands Matter for Sustainable Supply", cat: "Sustainability", date: "June 2026", img: "photo-1611418612389-3e442c6c8a26", excerpt: "Protecting shea tree landscapes is essential for long-term commodity viability. An examination of the ecological importance of the shea belt.", readTime: "6 min read" },
-  { slug: "shea-nut-to-butter", title: "From Shea Nut to Unrefined Shea Butter", cat: "Shea Industry", date: "May 2026", img: "photo-1573812461383-e5f8b759d12e", excerpt: "A step-by-step guide to how unrefined shea butter is produced from raw shea kernels — what buyers need to know about the process.", readTime: "8 min read" },
-  { slug: "sourcing-shea-internationally", title: "How International Buyers Source Shea Butter", cat: "Market Insights", date: "April 2026", img: "photo-1600189020840-e9918c25269d", excerpt: "A guide for procurement managers considering shea butter sourcing from West Africa — what to look for and how to evaluate suppliers.", readTime: "9 min read" },
-  { slug: "sustainable-sourcing-shea", title: "Sustainable Sourcing in the Shea Industry", cat: "Sustainability", date: "March 2026", img: "photo-1663919402819-afebaad0849a", excerpt: "What does responsible sourcing actually mean in the context of the shea industry, and how can buyers encourage better practices?", readTime: "6 min read" },
-];
+import { articles } from "../data/articles";
 
 const cats = ["All", "Supply Chain", "Community", "Sustainability", "Shea Industry", "Market Insights"];
 
@@ -24,7 +16,7 @@ export default function Insights() {
             <span className="w-8 h-px bg-[#B8860B]" />
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">Insights</span>
           </div>
-          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-xl leading-tight mb-6">Industry perspectives.</h1>
+          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-xl leading-tight mb-6">Shea industry insights for buyers.</h1>
           <p className="text-[16px] text-white/60 max-w-lg">Analysis, context and information for buyers and professionals in the shea and natural ingredients industry.</p>
         </div>
       </section>

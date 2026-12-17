@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import type { RouteObject } from "react-router";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -14,8 +14,9 @@ import FAQ from "./pages/FAQ";
 import RequestQuote from "./pages/RequestQuote";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
+import NotFound from "./pages/NotFound";
 
-export const router = createBrowserRouter([
+export const routes: RouteObject[] = [
   {
     path: "/",
     Component: Layout,
@@ -34,6 +35,7 @@ export const router = createBrowserRouter([
       { path: "request-a-quote", Component: RequestQuote },
       { path: "privacy-policy", Component: PrivacyPolicy },
       { path: "terms", Component: Terms },
+      { path: "*", Component: NotFound },
     ],
   },
-]);
+];

@@ -12,7 +12,7 @@ export default function Products() {
             <span className="w-8 h-px bg-[#B8860B]" />
             <span className="text-[11px] uppercase tracking-[0.2em] text-[#B8860B]">Products</span>
           </div>
-          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight">Natural ingredients. Industrial supply.</h1>
+          <h1 className="font-serif text-5xl lg:text-7xl text-white max-w-2xl leading-tight">Bulk shea butter and shea nuts from Ghana.</h1>
           <p className="text-[16px] text-white/60 max-w-lg mt-6">
             We supply unrefined shea butter and raw shea nuts from Ghana in bulk quantities, serving international manufacturers, traders and distributors.
           </p>
@@ -32,14 +32,14 @@ export default function Products() {
               <div className="p-10">
                 <h2 className="font-serif text-3xl text-[#1A1A18] mb-3">Unrefined Shea Butter</h2>
                 <p className="text-[14px] text-[#6B6356] leading-relaxed mb-6">
-                  Produced from carefully sourced shea kernels. Available in organic and conventional grades, packed in 30 kg export cartons for international buyers in cosmetics, personal care, food and industrial sectors.
+                  Produced from carefully sourced shea kernels. Available in organic and conventional grades, packed in 30 kg cartons for international buyers in cosmetics, personal care, food and industrial sectors.
                 </p>
                 <div className="grid grid-cols-2 gap-3 mb-7">
                   {[
                     { k: "Grade", v: "A / B available" },
                     { k: "Packaging", v: "30 kg cartons" },
                     { k: "Organic", v: "Available" },
-                    { k: "Export", v: "International" },
+                    { k: "Sales", v: "International" },
                   ].map(({ k, v }) => (
                     <div key={k} className="bg-[#F4EFE6] px-4 py-3">
                       <div className="text-[10px] uppercase tracking-wider text-[#9B9180] mb-0.5">{k}</div>
@@ -71,7 +71,7 @@ export default function Products() {
                     { k: "Type", v: "Raw / Dried" },
                     { k: "Origin", v: "Ghana" },
                     { k: "Supply", v: "Bulk" },
-                    { k: "Export", v: "International" },
+                    { k: "Sales", v: "International" },
                   ].map(({ k, v }) => (
                     <div key={k} className="bg-[#F4EFE6] px-4 py-3">
                       <div className="text-[10px] uppercase tracking-wider text-[#9B9180] mb-0.5">{k}</div>
